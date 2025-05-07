@@ -5,6 +5,11 @@
 
 `C:\Windows\system32>scp -r C:\Users\devod\for_copy/* gpadmin@192.168.1.70:/home/gpadmin/datasets`
 
+
+2.1 Зашел из командной строки в гп
+
+C:\Users\devod>ssh gpadmin@192.168.1.71
+
 3.Выполнил команду sudo и gpfdist
 
 `[gpadmin@localhost datasets]$ sudo sed -i 's/.$//' lineitem.tbl`
